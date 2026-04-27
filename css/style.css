@@ -1,0 +1,63 @@
+/* --- 1. IMPORTATION MONTSERRAT --- */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap");
+
+/* --- 2. IMPORTATIONS DES COMPOSANTS --- */
+@import url("components/container.css");
+@import url("components/navbar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/about.css");
+@import url("components/artwork.css");
+@import url("components/testimonial.css");
+
+/* --- 3. STYLE GLOBAL --- */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    background: #0A0A0B; /* Ton nouveau noir profond */
+    color: #E0E0E0;      /* Ton nouveau gris clair texturé */
+    line-height: 1.6;
+}
+
+/* --- 4. TYPOGRAPHIE DES TITRES --- */
+h1, h2, h3, h4 { 
+    margin: 0; 
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 700;
+    color: #E0E0E0;
+}
+
+h2 {
+    font-size: 48px;
+    letter-spacing: -1.5px;
+    margin-top: 0;
+    margin-bottom: 15px; 
+}
+
+h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* --- 5. UTILITAIRES & SECTIONS --- */
+.text-center { 
+    text-align: center; 
+}
+
+.section-padding { 
+    padding: 60px 0; 
+}
+
+.section-header {
+    margin-bottom: 30px;
+}
+
+.section-header p {
+    font-size: 20px;
+    font-weight: 300;
+    color: #AAA; /* Un peu plus sombre pour le contraste */
+    max-width: 800px;
+    margin-bottom: 20px;
+}

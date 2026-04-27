@@ -1,0 +1,87 @@
+/* --- SECTION ABOUT --- */
+
+.about-header { 
+    margin-bottom: 30px; 
+}
+
+.about-header h2 { 
+    font-size: 48px; 
+    color: #E0E0E0; /* Ton gris clair texturé */
+    margin-bottom: 15px; 
+    letter-spacing: -1.5px;
+}
+
+.about-header p { 
+    font-size: 20px; 
+    color: #AAA; /* Gris secondaire */
+    font-weight: 300; 
+    max-width: 850px; 
+    line-height: 1.6;
+}
+
+/* La grande boîte qui contient les points clés */
+.about-box {
+    background-color: #0A0A0B; 
+    border: 1px solid #232326; /* Ta bordure anthracite */
+    border-radius: 20px;
+    padding: 60px 40px;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 30px;
+}
+
+.feature-item {
+    flex: 1 1 calc(33.33% - 30px);
+    min-width: 260px;
+    text-align: left;
+}
+
+/* --- LE STYLE DES EMOJIS EN GRIS --- */
+.feature-icon { 
+    font-size: 32px; 
+    margin-bottom: 20px; 
+    display: block; 
+    /* Cette partie transforme l'emoji en noir et blanc */
+    filter: grayscale(100%); 
+    opacity: 0.6; /* On baisse l'opacité pour qu'il se fonde dans le gris #AAA */
+    transition: 0.3s ease;
+}
+
+/* Petit effet au survol : l'emoji redevient un peu plus blanc */
+.feature-item:hover .feature-icon {
+    opacity: 1;
+}
+
+.feature-item h3 { 
+    font-size: 22px; 
+    color: #E0E0E0; 
+    margin-bottom: 12px; 
+    font-weight: 700;
+}
+
+.feature-item p {
+    font-size: 16px;
+    color: #AAA;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* --- RESPONSIVE --- */
+
+@media (max-width: 1024px) {
+    .feature-item { 
+        flex: 1 1 calc(50% - 30px);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-header h2 { font-size: 36px; }
+    .feature-item { 
+        flex: 1 1 100%;
+    }
+    .about-box { 
+        padding: 40px 20px; 
+        gap: 40px;
+    }
+}

@@ -1,0 +1,43 @@
+.flex-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px; /* On augmente l'écart pour remplir l'espace */
+    margin-top: 40px;
+}
+
+.card {
+    /* On augmente la base pour que les cartes s'étalent mieux */
+    flex: 1 1 calc(33.33% - 30px); 
+    min-width: 320px; 
+    background: #111;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 35px;
+    border: 1px solid #232326;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 240px; /* Image plus haute pour donner de la stature */
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+.card h3 { 
+    font-size: 28px; /* Titre de carte bien visible */
+    margin-bottom: 12px; 
+    padding: 0 20px;
+    font-weight: 700;
+}
+
+.card p { 
+    color: #bbb; 
+    padding: 0 25px; 
+    font-size: 18px; /* Texte plus grand pour remplir la carte */
+    line-height: 1.6;
+}

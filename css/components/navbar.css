@@ -1,0 +1,9 @@
+.navbar {
+    background-color: rgba(10, 10, 11, 0.95); /* Ton nouveau noir avec transparence */
+    border-bottom: 1px solid #232326;
+}
+
+.logo-icon {
+    background-color: #d72324; /* Nouveau rouge */
+    color: #E0E0E0;
+}

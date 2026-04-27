@@ -1,0 +1,76 @@
+/* --- SECTION TESTIMONIALS --- */
+
+.testimonials-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px; /* Aligné sur la grille des prestations */
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    flex: 1 1 calc(50% - 30px); /* Deux par ligne sur desktop */
+    min-width: 320px;
+    background-color: #0A0A0B; /* Ton nouveau noir */
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #232326; /* Ta bordure anthracite */
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    border-color: #d72324; /* Ton nouveau rouge vif */
+    box-shadow: 0 10px 30px rgba(215, 35, 36, 0.05); /* Lueur très subtile */
+}
+
+.avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+    border: 2px solid #232326;
+}
+
+.stars {
+    color: #d72324; /* Étoiles en rouge Fanatik */
+    margin-bottom: 15px;
+    font-size: 1rem;
+    letter-spacing: 2px;
+}
+
+.testimonial-card h4 {
+    font-size: 22px; /* Plus d'impact avec Montserrat */
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #E0E0E0;
+}
+
+.testimonial-card p {
+    color: #AAA; /* Gris intermédiaire */
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-weight: 300; /* Look Montserrat léger */
+}
+
+.testimonial-author {
+    color: #E0E0E0;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- RESPONSIVE --- */
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        flex: 1 1 100%; /* Une seule carte sur mobile */
+        padding: 30px;
+    }
+}

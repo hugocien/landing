@@ -1,0 +1,31 @@
+.artwork-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px; /* Espace plus fin pour que l'image soit la star */
+    margin-top: 50px;
+}
+
+.artwork-item {
+    flex-basis: calc(25% - 20px);
+    flex-grow: 1;
+    margin: 10px;
+}
+
+.artwork-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #232326;
+    transition: 0.3s;
+}
+
+.artwork-item img:hover { transform: scale(1.03); }
+
+@media (max-width: 900px) {
+    .artwork-item { flex-basis: calc(33.33% - 20px); }
+}
+
+@media (max-width: 600px) {
+    .artwork-item { flex-basis: calc(50% - 20px); }
+}
